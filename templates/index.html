@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>FlavorGraph — Recipe Navigator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍳</text></svg>">
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🍳 FlavorGraph — Recipe Navigator</h1>
+    <p>Enter ingredients you have. Type an ingredient and press Enter to add it as a tag. Example: <em>egg, tomato, onion, cheese</em></p>
+
+    <div class="ingredients-container">
+      <div class="tags-container" id="tags-container"></div>
+      <div class="autocomplete-container">
+        <input type="text" id="ingredient-input" placeholder="Type an ingredient and press Enter..." />
+        <div id="autocomplete-dropdown" class="autocomplete-dropdown"></div>
+      </div>
+    </div>
+    
+    <div id="smart-suggestions" class="smart-suggestions" style="display: none;">
+      <h4>💡 Suggested ingredients to add:</h4>
+      <div id="suggestions-container" class="suggestions-container"></div>
+    </div>
+    <div class="row">
+      <label><input id="allow_subs" type="checkbox" checked> Allow substitutions</label>
+      &nbsp;&nbsp;
+      <label>Max substitutions: <input id="max_subs" type="number" value="1" min="0" max="3"></label>
+    </div>
+    <button id="findBtn">Find Recipes</button>
+
+    <div id="results"></div>
+  </div>
+
+  <script src="/static/main.js"></script>
+</body>
+</html>

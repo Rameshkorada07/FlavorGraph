@@ -1,0 +1,174 @@
+body { font-family: Arial, sans-serif; background:#f7f7fb; color:#222; padding:20px; }
+.container { max-width:900px; margin:20px auto; background:#fff; padding:20px; border-radius:8px; box-shadow:0 4px 18px rgba(0,0,0,0.06); }
+textarea { width:100%; padding:10px; border-radius:6px; border:1px solid #ddd; }
+button { padding:8px 14px; margin-top:10px; border-radius:6px; border:none; background:#0366d6; color:#fff; cursor:pointer;}
+button:hover { opacity:0.95; }
+.card { padding:12px 14px; border-radius:8px; background:#fcfcff; margin-top:12px; border:1px solid #eee;}
+.panel { padding:10px; background:#f2f6ff; border-radius:6px; margin-top:10px;}
+.row { margin:8px 0; }
+.miss { color:#b22222; font-weight:600; }
+.hint { margin-top:8px; color:#555; font-size:0.95em; }
+
+/* Ingredients container styles */
+.ingredients-container {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.tags-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+  min-height: 20px;
+}
+
+.ingredient-tag {
+  display: inline-flex;
+  align-items: center;
+  background: #e3f2fd;
+  color: #1976d2;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.9em;
+  font-weight: 500;
+  border: 1px solid #bbdefb;
+  gap: 6px;
+}
+
+.ingredient-tag .remove-btn {
+  background: none;
+  border: none;
+  color: #1976d2;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 0;
+  margin: 0;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.ingredient-tag .remove-btn:hover {
+  background: rgba(25, 118, 210, 0.1);
+}
+
+#ingredient-input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+/* Autocomplete styles */
+.autocomplete-container { 
+  position: relative; 
+  width: 100%; 
+}
+
+.autocomplete-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 0 0 6px 6px;
+  border-top: none;
+  max-height: 200px;
+  overflow-y: auto;
+  z-index: 1000;
+  display: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.autocomplete-item {
+  padding: 10px 12px;
+  cursor: pointer;
+  border-bottom: 1px solid #f0f0f0;
+  background: white;
+  transition: background-color 0.2s;
+  font-size: 0.9em;
+}
+
+.autocomplete-item:hover,
+.autocomplete-item.highlighted {
+  background-color: #f0f8ff;
+}
+
+.autocomplete-item:last-child {
+  border-bottom: none;
+}
+
+/* Smart suggestions styles */
+.smart-suggestions {
+  margin: 15px 0;
+  padding: 15px;
+  background: #f8f9ff;
+  border: 1px solid #e1e8ff;
+  border-radius: 8px;
+}
+
+.smart-suggestions h4 {
+  margin: 0 0 10px 0;
+  color: #1976d2;
+  font-size: 0.95em;
+}
+
+.suggestions-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.suggestion-item {
+  display: inline-flex;
+  align-items: center;
+  background: #fff;
+  color: #333;
+  padding: 6px 12px;
+  border-radius: 16px;
+  font-size: 0.85em;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  transition: all 0.2s;
+  gap: 6px;
+}
+
+.suggestion-item:hover {
+  background: #e3f2fd;
+  border-color: #1976d2;
+  color: #1976d2;
+}
+
+.suggestion-item .add-btn {
+  background: none;
+  border: none;
+  color: #1976d2;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 0;
+  margin: 0;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.suggestion-item .add-btn:hover {
+  background: rgba(25, 118, 210, 0.1);
+}
+
+.suggestion-meta {
+  font-size: 0.75em;
+  color: #666;
+  margin-left: 4px;
+}

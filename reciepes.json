@@ -1,0 +1,301 @@
+[
+    {
+      "id": 1,
+      "title": "Classic Omelette",
+      "ingredients": [
+        {"name": "egg", "importance": 1.0},
+        {"name": "milk", "importance": 0.3},
+        {"name": "butter", "importance": 0.5},
+        {"name": "salt", "importance": 0.2},
+        {"name": "black pepper", "importance": 0.2},
+        {"name": "cheddar cheese", "importance": 0.5}
+      ],
+      "time_minutes": 10,
+      "popularity": 0.8
+    },
+    {
+      "id": 2,
+      "title": "Tomato Onion Scrambled Eggs",
+      "ingredients": [
+        {"name": "egg", "importance": 1.0},
+        {"name": "tomato", "importance": 0.6},
+        {"name": "onion", "importance": 0.5},
+        {"name": "salt", "importance": 0.2},
+        {"name": "oil", "importance": 0.4}
+      ],
+      "time_minutes": 12,
+      "popularity": 0.6
+    },
+    {
+      "id": 3,
+      "title": "Pasta with Tomato Sauce",
+      "ingredients": [
+        {"name": "pasta", "importance": 1.0},
+        {"name": "tomato", "importance": 0.8},
+        {"name": "garlic", "importance": 0.3},
+        {"name": "olive oil", "importance": 0.4},
+        {"name": "salt", "importance": 0.2},
+        {"name": "basil", "importance": 0.2}
+      ],
+      "time_minutes": 25,
+      "popularity": 0.7
+    },
+    {
+      "id": 4,
+      "title": "Grilled Cheese Sandwich",
+      "ingredients": [
+        {"name": "bread", "importance": 1.0},
+        {"name": "butter", "importance": 0.5},
+        {"name": "cheddar cheese", "importance": 1.0}
+      ],
+      "time_minutes": 8,
+      "popularity": 0.65
+    },
+    {
+      "id": 5,
+      "title": "Veggie Salad",
+      "ingredients": [
+        {"name": "lettuce", "importance": 1.0},
+        {"name": "tomato", "importance": 0.6},
+        {"name": "cucumber", "importance": 0.6},
+        {"name": "olive oil", "importance": 0.2},
+        {"name": "lemon", "importance": 0.2},
+        {"name": "salt", "importance": 0.1}
+      ],
+      "time_minutes": 10,
+      "popularity": 0.5
+    },
+    {
+      "id": 6,
+      "title": "Grilled Chicken Breast",
+      "ingredients": [
+        {"name": "chicken breast", "importance": 1.0},
+        {"name": "olive oil", "importance": 0.4},
+        {"name": "garlic", "importance": 0.3},
+        {"name": "salt", "importance": 0.3},
+        {"name": "black pepper", "importance": 0.2},
+        {"name": "lemon", "importance": 0.2}
+      ],
+      "time_minutes": 20,
+      "popularity": 0.9
+    },
+    {
+      "id": 7,
+      "title": "Chicken Curry",
+      "ingredients": [
+        {"name": "chicken", "importance": 1.0},
+        {"name": "onion", "importance": 0.7},
+        {"name": "tomato", "importance": 0.6},
+        {"name": "ginger", "importance": 0.4},
+        {"name": "garlic", "importance": 0.4},
+        {"name": "curry powder", "importance": 0.8},
+        {"name": "coconut milk", "importance": 0.6},
+        {"name": "oil", "importance": 0.3},
+        {"name": "salt", "importance": 0.2}
+      ],
+      "time_minutes": 45,
+      "popularity": 0.85
+    },
+    {
+      "id": 8,
+      "title": "Chicken Fried Rice",
+      "ingredients": [
+        {"name": "rice", "importance": 1.0},
+        {"name": "chicken", "importance": 0.8},
+        {"name": "egg", "importance": 0.6},
+        {"name": "soy sauce", "importance": 0.5},
+        {"name": "onion", "importance": 0.4},
+        {"name": "garlic", "importance": 0.3},
+        {"name": "oil", "importance": 0.4},
+        {"name": "green onion", "importance": 0.2}
+      ],
+      "time_minutes": 25,
+      "popularity": 0.8
+    },
+    {
+      "id": 9,
+      "title": "Chicken Caesar Salad",
+      "ingredients": [
+        {"name": "chicken breast", "importance": 0.8},
+        {"name": "lettuce", "importance": 1.0},
+        {"name": "parmesan cheese", "importance": 0.6},
+        {"name": "caesar dressing", "importance": 0.7},
+        {"name": "croutons", "importance": 0.4},
+        {"name": "black pepper", "importance": 0.1}
+      ],
+      "time_minutes": 15,
+      "popularity": 0.75
+    },
+    {
+      "id": 10,
+      "title": "Beef Stir Fry",
+      "ingredients": [
+        {"name": "beef", "importance": 1.0},
+        {"name": "bell pepper", "importance": 0.6},
+        {"name": "onion", "importance": 0.5},
+        {"name": "soy sauce", "importance": 0.6},
+        {"name": "garlic", "importance": 0.3},
+        {"name": "ginger", "importance": 0.3},
+        {"name": "oil", "importance": 0.4}
+      ],
+      "time_minutes": 20,
+      "popularity": 0.7
+    },
+    {
+      "id": 11,
+      "title": "Fish Tacos",
+      "ingredients": [
+        {"name": "fish", "importance": 1.0},
+        {"name": "tortilla", "importance": 0.8},
+        {"name": "cabbage", "importance": 0.5},
+        {"name": "lime", "importance": 0.4},
+        {"name": "cilantro", "importance": 0.3},
+        {"name": "sour cream", "importance": 0.3},
+        {"name": "salt", "importance": 0.2}
+      ],
+      "time_minutes": 25,
+      "popularity": 0.65
+    },
+    {
+      "id": 12,
+      "title": "Vegetable Soup",
+      "ingredients": [
+        {"name": "carrot", "importance": 0.7},
+        {"name": "celery", "importance": 0.6},
+        {"name": "onion", "importance": 0.6},
+        {"name": "potato", "importance": 0.5},
+        {"name": "vegetable broth", "importance": 1.0},
+        {"name": "tomato", "importance": 0.4},
+        {"name": "garlic", "importance": 0.3},
+        {"name": "salt", "importance": 0.2},
+        {"name": "black pepper", "importance": 0.1}
+      ],
+      "time_minutes": 35,
+      "popularity": 0.6
+    },
+    {
+      "id": 13,
+      "title": "Pancakes",
+      "ingredients": [
+        {"name": "flour", "importance": 1.0},
+        {"name": "milk", "importance": 0.8},
+        {"name": "egg", "importance": 0.7},
+        {"name": "sugar", "importance": 0.4},
+        {"name": "baking powder", "importance": 0.6},
+        {"name": "butter", "importance": 0.3},
+        {"name": "salt", "importance": 0.1}
+      ],
+      "time_minutes": 20,
+      "popularity": 0.85
+    },
+    {
+      "id": 14,
+      "title": "Chicken Noodle Soup",
+      "ingredients": [
+        {"name": "chicken", "importance": 0.8},
+        {"name": "noodles", "importance": 0.8},
+        {"name": "chicken broth", "importance": 1.0},
+        {"name": "carrot", "importance": 0.5},
+        {"name": "celery", "importance": 0.5},
+        {"name": "onion", "importance": 0.4},
+        {"name": "garlic", "importance": 0.2},
+        {"name": "salt", "importance": 0.2},
+        {"name": "black pepper", "importance": 0.1}
+      ],
+      "time_minutes": 40,
+      "popularity": 0.9
+    },
+    {
+      "id": 15,
+      "title": "Spaghetti Carbonara",
+      "ingredients": [
+        {"name": "spaghetti", "importance": 1.0},
+        {"name": "bacon", "importance": 0.8},
+        {"name": "egg", "importance": 0.8},
+        {"name": "parmesan cheese", "importance": 0.7},
+        {"name": "garlic", "importance": 0.3},
+        {"name": "black pepper", "importance": 0.3},
+        {"name": "olive oil", "importance": 0.2}
+      ],
+      "time_minutes": 20,
+      "popularity": 0.8
+    },
+    {
+      "id": 16,
+      "title": "Chicken Teriyaki",
+      "ingredients": [
+        {"name": "chicken thigh", "importance": 1.0},
+        {"name": "soy sauce", "importance": 0.7},
+        {"name": "mirin", "importance": 0.5},
+        {"name": "sugar", "importance": 0.4},
+        {"name": "ginger", "importance": 0.3},
+        {"name": "garlic", "importance": 0.3},
+        {"name": "oil", "importance": 0.3}
+      ],
+      "time_minutes": 25,
+      "popularity": 0.75
+    },
+    {
+      "id": 17,
+      "title": "Mushroom Risotto",
+      "ingredients": [
+        {"name": "arborio rice", "importance": 1.0},
+        {"name": "mushroom", "importance": 0.8},
+        {"name": "vegetable broth", "importance": 0.8},
+        {"name": "onion", "importance": 0.5},
+        {"name": "white wine", "importance": 0.4},
+        {"name": "parmesan cheese", "importance": 0.6},
+        {"name": "butter", "importance": 0.4},
+        {"name": "garlic", "importance": 0.3}
+      ],
+      "time_minutes": 35,
+      "popularity": 0.7
+    },
+    {
+      "id": 18,
+      "title": "Chicken Quesadilla",
+      "ingredients": [
+        {"name": "chicken", "importance": 0.8},
+        {"name": "tortilla", "importance": 1.0},
+        {"name": "cheese", "importance": 0.8},
+        {"name": "bell pepper", "importance": 0.4},
+        {"name": "onion", "importance": 0.3},
+        {"name": "oil", "importance": 0.2}
+      ],
+      "time_minutes": 15,
+      "popularity": 0.8
+    },
+    {
+      "id": 19,
+      "title": "Beef Burger",
+      "ingredients": [
+        {"name": "ground beef", "importance": 1.0},
+        {"name": "burger bun", "importance": 0.8},
+        {"name": "lettuce", "importance": 0.3},
+        {"name": "tomato", "importance": 0.3},
+        {"name": "onion", "importance": 0.2},
+        {"name": "cheese", "importance": 0.5},
+        {"name": "salt", "importance": 0.2},
+        {"name": "black pepper", "importance": 0.2}
+      ],
+      "time_minutes": 20,
+      "popularity": 0.9
+    },
+    {
+      "id": 20,
+      "title": "Chicken Tikka Masala",
+      "ingredients": [
+        {"name": "chicken", "importance": 1.0},
+        {"name": "yogurt", "importance": 0.6},
+        {"name": "tomato sauce", "importance": 0.8},
+        {"name": "heavy cream", "importance": 0.6},
+        {"name": "garam masala", "importance": 0.7},
+        {"name": "ginger", "importance": 0.4},
+        {"name": "garlic", "importance": 0.4},
+        {"name": "onion", "importance": 0.5},
+        {"name": "oil", "importance": 0.3}
+      ],
+      "time_minutes": 50,
+      "popularity": 0.85
+    }
+  ]
